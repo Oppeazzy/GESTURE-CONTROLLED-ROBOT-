@@ -1,5 +1,5 @@
 
-# Gesture-Controlled Robot (ICT 215)
+# Bluetooth Gesture-Controlled Robot (ICT 215)
 
 This project presents the design, simulation, and implementation of a gesture-controlled robotic system developed as part of the ICT 215 – Robotics and Embedded Systems course at Bells University of Technology.
 
